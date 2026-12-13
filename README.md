@@ -20,6 +20,8 @@ CodeZen is a high-performance, full-stack platform for competitive programming a
 
 ---
 
+<img src="./codezen_arch.png" alt="CodeZen Architecture Diagram" width="100%">
+
 ## 📋 Table of Contents
 
 - [✨ Feature Highlights](#-feature-highlights)
